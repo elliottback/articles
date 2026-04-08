@@ -55,6 +55,6 @@
     "npm": "use yarn instead",
     "yarn": "4.13.0"
   },
-  "description": "Website for So You Want To Buy A Cask?",
+  "description": "Website for Articles",
   "packageManager": "yarn@4.13.0"
 }
